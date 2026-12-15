@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "nombre": "<html>",
+    "categoria": "Estructura básica del documento",
+    "nivel": "Básico",
+    "descripcion": "Es la etiqueta raíz de todo documento HTML. Indica al navegador que el contenido que contiene es una página web. Todo el resto de etiquetas deben estar dentro de ella.",
+    "analogia_vida_real": "Es como la carpeta principal de un proyecto o la caja más grande que contiene todas las demás cajas. Sin ella, el navegador no sabe que está leyendo una página HTML.",
+    "usos_comunes": [
+      "Envolver todo el contenido de una página web",
+      "Declarar el idioma de la página con el atributo lang"
+    ],
+    "sintaxis_basica": "<html lang=\"es\">\n  <!-- todo el contenido de la página -->\n</html>",
+    "cuando_no_usar": "No debes crear varios elementos <html> en la misma página. Solo puede haber uno.",
+    "palabras_clave": ["html", "raiz", "documento", "etiqueta principal", "lang"],
+    "codigo_ejemplo": "<!DOCTYPE html>\n<html lang=\"es\">\n  <head>\n    <title>Mi primera página</title>\n  </head>\n  <body>\n    <h1>Hola mundo</h1>\n  </body>\n</html>"
+  },
+  {
+    "id": 2,
+    "nombre": "<head>",
+    "categoria": "Estructura básica del documento",
+    "nivel": "Básico",
+    "descripcion": "Contiene información sobre la página que no se muestra directamente al usuario, como el título, la codificación de caracteres, estilos y scripts.",
+    "analogia_vida_real": "Es como la etiqueta de información de un producto o el encabezado interno de un documento: tiene datos importantes, pero no forma parte del contenido visible.",
+    "usos_comunes": [
+      "Definir el título que aparece en la pestaña del navegador",
+      "Enlazar archivos CSS y JavaScript",
+      "Configurar la vista en dispositivos móviles (viewport)"
+    ],
+    "sintaxis_basica": "<head>\n  <title>Título de la página</title>\n</head>",
+    "cuando_no_usar": "No pongas contenido visible para el usuario dentro de <head>. Todo lo que el usuario debe ver va en <body>.",
+    "palabras_clave": ["head", "cabecera", "metadatos", "titulo", "css", "script"],
+    "codigo_ejemplo": "<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Mi Página Web</title>\n  <link rel=\"stylesheet\" href=\"styles.css\">\n</head>"
+  },
+  {
+    "id": 3,
+    "nombre": "<body>",
+    "categoria": "Estructura básica del documento",
+    "nivel": "Básico",
+    "descripcion": "Contiene todo el contenido visible de la página web: textos, imágenes, enlaces, secciones, formularios, etc.",
+    "analogia_vida_real": "Si la página fuera un libro, el <body> sería todo lo que está impreso en las páginas (el contenido real), mientras que el <head> sería la información de la portada y los créditos.",
+    "usos_comunes": [
+      "Colocar todo el contenido que el usuario ve",
+      "Estructurar la página con encabezados, párrafos, listas e imágenes"
+    ],
+    "sintaxis_basica": "<body>\n  <!-- contenido visible -->\n</body>",
+    "cuando_no_usar": "No coloques información de configuración (como el título de la pestaña o los estilos) dentro de <body>. Eso pertenece al <head>.",
+    "palabras_clave": ["body", "cuerpo", "contenido visible", "pagina"],
+    "codigo_ejemplo": "<body>\n  <h1>Bienvenido</h1>\n  <p>Esta es mi primera página web.</p>\n  <a href=\"https://ejemplo.com\">Visitar sitio</a>\n</body>"
+  },
+  {
+    "id": 4,
+    "nombre": "<h1> a <h6>",
+    "categoria": "Textos y títulos",
+    "nivel": "Básico",
+    "descripcion": "Son las etiquetas de encabezado o títulos. <h1> representa el título más importante y <h6> el de menor importancia. Ayudan a organizar jerárquicamente el contenido.",
+    "analogia_vida_real": "Son como los títulos y subtítulos de un libro o de un artículo: el <h1> es el título principal del capítulo, el <h2> son los apartados, el <h3> los subapartados, y así sucesivamente.",
+    "usos_comunes": [
+      "Definir el título principal de la página (<h1>)",
+      "Organizar el contenido en secciones y subsecciones",
+      "Mejorar la accesibilidad y el SEO"
+    ],
+    "sintaxis_basica": "<h1>Título principal</h1>\n<h2>Subtítulo</h2>",
+    "cuando_no_usar": "No uses los encabezados solo para hacer el texto más grande o más llamativo. Para eso está el CSS. Usa los encabezados según la importancia real del contenido.",
+    "palabras_clave": ["h1", "h2", "titulo", "encabezado", "jerarquia", "subtitulo"],
+    "codigo_ejemplo": "<h1>Guía de HTML</h1>\n<h2>Estructura básica</h2>\n<p>Contenido de la sección...</p>\n<h2>Textos y títulos</h2>\n<p>Más contenido...</p>"
+  },
+  {
+    "id": 5,
+    "nombre": "<p>",
+    "categoria": "Textos y títulos",
+    "nivel": "Básico",
+    "descripcion": "Define un párrafo de texto. Es la etiqueta más común para mostrar bloques de texto normal en una página.",
+    "analogia_vida_real": "Es como un párrafo en un libro o en un artículo de blog: un bloque de texto que trata una idea y está separado visualmente de los demás.",
+    "usos_comunes": [
+      "Escribir el contenido principal de una página",
+      "Separar ideas en bloques de texto legibles",
+      "Acompañar títulos e imágenes con explicaciones"
+    ],
+    "sintaxis_basica": "<p>Este es un párrafo de texto.</p>",
+    "cuando_no_usar": "No uses varios <br> seguidos para crear espacio entre textos. Es mejor usar varios párrafos <p> y controlar el espaciado con CSS.",
+    "palabras_clave": ["p", "parrafo", "texto", "contenido"],
+    "codigo_ejemplo": "<h1>Aprendiendo HTML</h1>\n<p>HTML es el lenguaje de marcado que usamos para crear páginas web.</p>\n<p>Con él definimos la estructura y el contenido de un sitio.</p>"
+  }
+]

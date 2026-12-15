@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glosario para Developers</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Glosario para Developers</h1>
+      <p>Aprende conceptos de programación de forma sencilla</p>
+    </header>
+
+    <main>
+      <!-- Filtros -->
+      <section class="filtros">
+        <div class="filtro-grupo">
+          <label for="filtro-nivel">Nivel:</label>
+          <select id="filtro-nivel">
+            <option value="todos">Todos los niveles</option>
+            <option value="Básico">Básico</option>
+            <option value="Intermedio">Intermedio</option>
+            <option value="Avanzado">Avanzado</option>
+          </select>
+        </div>
+
+        <div class="filtro-grupo">
+          <label for="filtro-categoria">Categoría:</label>
+          <select id="filtro-categoria">
+            <option value="todos">Todas las categorías</option>
+            <!-- Las opciones se llenarán con JavaScript -->
+          </select>
+        </div>
+      </section>
+
+      <!-- Lista de conceptos -->
+      <div id="lista-conceptos">
+        <p>Cargando conceptos...</p>
+      </div>
+    </main>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
