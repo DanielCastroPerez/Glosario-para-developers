@@ -81,5 +81,142 @@
     "cuando_no_usar": "No uses varios &lt;br&gt; seguidos para crear espacio entre textos. Es mejor usar varios párrafos &lt;p&gt; y controlar el espaciado con CSS.",
     "palabras_clave": ["p", "parrafo", "texto", "contenido"],
     "codigo_ejemplo": "&lt;h1&gt;Aprendiendo HTML&lt;/h1&gt;\n&lt;p&gt;HTML es el lenguaje de marcado que usamos para crear páginas web.&lt;/p&gt;\n&lt;p&gt;Con él definimos la estructura y el contenido de un sitio.&lt;/p&gt;"
+  },
+  {
+    "id": 6,
+    "nombre": "&lt;title&gt;",
+    "categoria": "Estructura básica del documento",
+    "nivel": "Básico",
+    "descripcion": "Define el título de la página que aparece en la pestaña del navegador, en los resultados de búsqueda y cuando se guarda como favorito.",
+    "analogia_vida_real": "Es como el título que le pones a un documento de Word o al nombre de un archivo. Es lo primero que ve la gente para saber de qué trata la página.",
+    "usos_comunes": [
+      "Mostrar el nombre de la página en la pestaña del navegador",
+      "Ayudar al SEO (aparecer mejor en Google)",
+      "Identificar la página cuando se guarda en favoritos"
+    ],
+    "sintaxis_basica": "&lt;title&gt;Título de la página&lt;/title&gt;",
+    "cuando_no_usar": "No pongas títulos excesivamente largos ni uses solo palabras clave. El título debe ser claro y describir bien el contenido de la página.",
+    "palabras_clave": ["title", "titulo", "pestaña", "seo", "favoritos"],
+    "codigo_ejemplo": "&lt;head&gt;\n  &lt;title&gt;Glosario para Developers - Aprende HTML&lt;/title&gt;\n&lt;/head&gt;"
+  },
+  {
+    "id": 7,
+    "nombre": "&lt;meta&gt;",
+    "categoria": "Estructura básica del documento",
+    "nivel": "Básico",
+    "descripcion": "Proporciona metadatos (información) sobre la página web. Esta información no se muestra directamente al usuario, pero es muy importante para el navegador y los motores de búsqueda.",
+    "analogia_vida_real": "Es como la etiqueta de información de un producto: contiene datos importantes (autor, descripción, configuración) que no forman parte del contenido visible, pero ayudan a entenderlo y mostrarlo correctamente.",
+    "usos_comunes": [
+      "Definir la codificación de caracteres (UTF-8)",
+      "Configurar cómo se ve la página en móviles (viewport)",
+      "Agregar descripción para redes sociales y buscadores"
+    ],
+    "sintaxis_basica": "&lt;meta charset=\"UTF-8\"&gt;\n&lt;meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"&gt;",
+    "cuando_no_usar": "No uses &lt;meta&gt; para mostrar información al usuario. Los metadatos son solo para el navegador y los buscadores.",
+    "palabras_clave": ["meta", "metadatos", "charset", "viewport", "seo", "descripcion"],
+    "codigo_ejemplo": "&lt;head&gt;\n  &lt;meta charset=\"UTF-8\"&gt;\n  &lt;meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"&gt;\n  &lt;meta name=\"description\" content=\"Glosario sencillo de conceptos de programación\"&gt;\n&lt;/head&gt;"
+  },
+  {
+    "id": 8,
+    "nombre": "&lt;link&gt;",
+    "categoria": "Estructura básica del documento",
+    "nivel": "Básico",
+    "descripcion": "Se usa principalmente para conectar archivos externos a la página HTML, especialmente hojas de estilo CSS. También se puede usar para iconos (favicon) y otros recursos.",
+    "analogia_vida_real": "Es como poner un enlace o una referencia a otro documento. En lugar de escribir todo el CSS dentro del HTML, lo conectas desde un archivo externo usando &lt;link&gt;.",
+    "usos_comunes": [
+      "Enlazar una hoja de estilos CSS",
+      "Agregar el icono de la página (favicon)",
+      "Conectar fuentes de Google Fonts"
+    ],
+    "sintaxis_basica": "&lt;link rel=\"stylesheet\" href=\"styles.css\"&gt;",
+    "cuando_no_usar": "No uses &lt;link&gt; para cargar JavaScript (para eso existe la etiqueta &lt;script&gt;). Tampoco lo uses para crear enlaces clickeables (para eso está la etiqueta &lt;a&gt;).",
+    "palabras_clave": ["link", "css", "stylesheet", "favicon", "recursos externos"],
+    "codigo_ejemplo": "&lt;head&gt;\n  &lt;link rel=\"stylesheet\" href=\"css/styles.css\"&gt;\n  &lt;link rel=\"icon\" href=\"favicon.ico\" type=\"image/x-icon\"&gt;\n&lt;/head&gt;"
+  },
+  {
+    "id": 9,
+    "nombre": "&lt;script&gt;",
+    "categoria": "Estructura básica del documento",
+    "nivel": "Básico",
+    "descripcion": "Permite agregar JavaScript a la página. Se puede escribir el código directamente dentro de la etiqueta o conectar un archivo JavaScript externo.",
+    "analogia_vida_real": "Si HTML es la estructura de una casa y CSS es la decoración, JavaScript (a través de &lt;script&gt;) es el sistema eléctrico y la automatización: hace que las cosas funcionen e interactúen.",
+    "usos_comunes": [
+      "Conectar un archivo JavaScript externo",
+      "Escribir código JavaScript directamente en la página",
+      "Agregar interactividad (botones, formularios, etc.)"
+    ],
+    "sintaxis_basica": "&lt;script src=\"js/app.js\"&gt;&lt;/script&gt;\n\n&lt;!-- O código directo --&gt;\n&lt;script&gt;\n  console.log(\"Hola mundo\");\n&lt;/script&gt;",
+    "cuando_no_usar": "Evita poner mucho JavaScript directamente dentro del HTML. Es mejor tenerlo en archivos externos para que el código sea más ordenado y fácil de mantener.",
+    "palabras_clave": ["script", "javascript", "js", "interactividad", "archivo externo"],
+    "codigo_ejemplo": "&lt;!-- Al final del body (recomendado) --&gt;\n&lt;script src=\"js/app.js\"&gt;&lt;/script&gt;"
+  }
+  ,
+  {
+    "id": 10,
+    "nombre": "&lt;header&gt;",
+    "categoria": "Organización y secciones de la página",
+    "nivel": "Básico",
+    "descripcion": "Representa el encabezado de una página o de una sección. Normalmente contiene el logo, el título principal y el menú de navegación.",
+    "analogia_vida_real": "Es como el membrete de una carta o la cabecera de un periódico: lo primero que ves y que te da contexto sobre el contenido.",
+    "usos_comunes": [
+      "Colocar el logo y el nombre del sitio",
+      "Incluir el menú de navegación principal",
+      "Encabezado de una sección importante"
+    ],
+    "sintaxis_basica": "&lt;header&gt;\n  &lt;!-- logo, título, navegación --&gt;\n&lt;/header&gt;",
+    "cuando_no_usar": "No uses &lt;header&gt; solo para dar estilo o porque necesitas un contenedor. Si no tiene un significado de encabezado, es mejor usar un &lt;div&gt;.",
+    "palabras_clave": ["header", "encabezado", "cabecera", "logo", "navegacion"],
+    "codigo_ejemplo": "&lt;header&gt;\n  &lt;h1&gt;Mi Sitio Web&lt;/h1&gt;\n  &lt;nav&gt;\n    &lt;a href=\"/\"&gt;Inicio&lt;/a&gt;\n    &lt;a href=\"/blog\"&gt;Blog&lt;/a&gt;\n  &lt;/nav&gt;\n&lt;/header&gt;"
+  },
+  {
+    "id": 11,
+    "nombre": "&lt;nav&gt;",
+    "categoria": "Organización y secciones de la página",
+    "nivel": "Básico",
+    "descripcion": "Define una sección de navegación principal. Se usa para agrupar los enlaces más importantes que permiten moverse por el sitio.",
+    "analogia_vida_real": "Es como el menú de un restaurante o el índice de un libro: te muestra las opciones principales para que sepas a dónde puedes ir.",
+    "usos_comunes": [
+      "Menú principal del sitio web",
+      "Menú de navegación en el header",
+      "Lista de enlaces importantes de la página"
+    ],
+    "sintaxis_basica": "&lt;nav&gt;\n  &lt;a href=\"/\"&gt;Inicio&lt;/a&gt;\n  &lt;a href=\"/servicios\"&gt;Servicios&lt;/a&gt;\n&lt;/nav&gt;",
+    "cuando_no_usar": "No envuelvas todos los enlaces de la página en &lt;nav&gt;. Úsalo solo para la navegación principal, no para enlaces sueltos dentro del contenido.",
+    "palabras_clave": ["nav", "navegacion", "menu", "enlaces", "menu principal"],
+    "codigo_ejemplo": "&lt;nav&gt;\n  &lt;ul&gt;\n    &lt;li&gt;&lt;a href=\"/\"&gt;Inicio&lt;/a&gt;&lt;/li&gt;\n    &lt;li&gt;&lt;a href=\"/cursos\"&gt;Cursos&lt;/a&gt;&lt;/li&gt;\n    &lt;li&gt;&lt;a href=\"/contacto\"&gt;Contacto&lt;/a&gt;&lt;/li&gt;\n  &lt;/ul&gt;\n&lt;/nav&gt;"
+  },
+  {
+    "id": 12,
+    "nombre": "&lt;main&gt;",
+    "categoria": "Organización y secciones de la página",
+    "nivel": "Básico",
+    "descripcion": "Representa el contenido principal de la página. Debe haber solo un &lt;main&gt; por página y dentro de él va la información más importante.",
+    "analogia_vida_real": "Es como el cuerpo de un artículo o la parte central de una revista: donde está el contenido realmente importante, no la publicidad ni el menú.",
+    "usos_comunes": [
+      "Contener el contenido principal de la página",
+      "Ayudar a la accesibilidad (los lectores de pantalla pueden saltar directo al contenido)",
+      "Organizar mejor la estructura semántica"
+    ],
+    "sintaxis_basica": "&lt;main&gt;\n  &lt;!-- contenido principal --&gt;\n&lt;/main&gt;",
+    "cuando_no_usar": "No pongas el menú de navegación, el footer o barras laterales dentro de &lt;main&gt;. Tampoco uses más de un &lt;main&gt; por página.",
+    "palabras_clave": ["main", "contenido principal", "contenido central", "semantica"],
+    "codigo_ejemplo": "&lt;main&gt;\n  &lt;h1&gt;Aprende HTML&lt;/h1&gt;\n  &lt;p&gt;Este es el contenido principal de la página.&lt;/p&gt;\n&lt;/main&gt;"
+  },
+  {
+    "id": 13,
+    "nombre": "&lt;footer&gt;",
+    "categoria": "Organización y secciones de la página",
+    "nivel": "Básico",
+    "descripcion": "Representa el pie de página o el pie de una sección. Normalmente contiene información de copyright, enlaces secundarios, datos de contacto o redes sociales.",
+    "analogia_vida_real": "Es como el pie de página de un documento o de una revista: aparece al final y suele tener información adicional o legal.",
+    "usos_comunes": [
+      "Mostrar copyright y año",
+      "Enlaces secundarios (aviso legal, privacidad, contacto)",
+      "Iconos de redes sociales"
+    ],
+    "sintaxis_basica": "&lt;footer&gt;\n  &lt;!-- información del pie de página --&gt;\n&lt;/footer&gt;",
+    "cuando_no_usar": "No uses &lt;footer&gt; en medio del contenido principal. Está pensado para ir al final de la página o de una sección.",
+    "palabras_clave": ["footer", "pie de pagina", "copyright", "enlaces secundarios"],
+    "codigo_ejemplo": "&lt;footer&gt;\n  &lt;p&gt;&copy; 2026 Glosario para Developers. Todos los derechos reservados.&lt;/p&gt;\n  &lt;a href=\"/privacidad\"&gt;Política de privacidad&lt;/a&gt;\n&lt;/footer&gt;"
   }
 ]

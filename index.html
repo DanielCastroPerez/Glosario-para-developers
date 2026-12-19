@@ -14,7 +14,12 @@
 
     <main>
       <!-- Filtros -->
-      <section class="filtros">
+      <section class="filtros" id="seccion-filtros">
+        <div class="filtro-grupo">
+          <label for="busqueda">Buscar:</label>
+          <input type="text" id="busqueda" placeholder="Nombre o palabra clave...">
+        </div>
+
         <div class="filtro-grupo">
           <label for="filtro-nivel">Nivel:</label>
           <select id="filtro-nivel">
@@ -29,7 +34,6 @@
           <label for="filtro-categoria">Categoría:</label>
           <select id="filtro-categoria">
             <option value="todos">Todas las categorías</option>
-            <!-- Las opciones se llenarán con JavaScript -->
           </select>
         </div>
       </section>
@@ -37,6 +41,11 @@
       <!-- Lista de conceptos -->
       <div id="lista-conceptos">
         <p>Cargando conceptos...</p>
+      </div>
+
+      <!-- Vista de detalle (oculta al inicio) -->
+      <div id="detalle-concepto" class="oculto">
+        <!-- Aquí se cargará el detalle -->
       </div>
     </main>
 
