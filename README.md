@@ -1,6 +1,3 @@
-Claro, aquí tienes un **README.md** limpio, profesional y adecuado para tu proyecto:
-
-```markdown
 # Glosario para Developers
 
 Plataforma educativa sencilla para aprender conceptos de programación mediante explicaciones claras, analogías de la vida real, ejemplos de código y buenas prácticas.

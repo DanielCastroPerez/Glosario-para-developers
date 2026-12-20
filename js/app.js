@@ -48,12 +48,13 @@ function mostrarConceptos(conceptos) {
   conceptos.forEach(concepto => {
     html += `
       <article class="tarjeta-concepto" data-id="${concepto.id}">
-        <h2>${concepto.nombre}</h2>
+        <h2> ${concepto.nombre}</h2>
         <div class="meta">
           <span class="categoria">${concepto.categoria}</span>
           <span class="nivel nivel-${concepto.nivel.toLowerCase()}">${concepto.nivel}</span>
         </div>
-        <p class="descripcion-corta">${concepto.descripcion.substring(0, 120)}...</p>
+        <p class="descripcion-corta">${concepto.descripcion.substring(0, 120)}.</p>
+        <span class="card-more">Ver más →</span>
       </article>
     `;
   });

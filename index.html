@@ -4,10 +4,38 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Glosario para Developers</title>
+      <!-- Open Graph -->
+      <meta property="og:type" content="website">
+      <meta property="og:title" content="Glosario para Developers | Aprende conceptos de programación facilmente">
+      <meta property="og:description"
+        content="Aprende conceptos de programación de forma sencilla con nuestro glosario para developers. Encuentra definiciones claras y ejemplos prácticos para mejorar tus habilidades de desarrollo.">
+      <meta property="og:url" content="https://danielcastroperez.github.io/Glosario-para-developers/">
+      <meta property="og:image"
+        content="https://danielcastroperez.github.io/Glosario-para-developers/assets/imagenes/preview.webp">
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+      <meta property="og:image:alt" content="Vista previa del glosario para developers">
+      <!-- X / Twitter Cards -->
+      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:title" content="Glosario para Developers | Aprende conceptos de programación facilmente">
+      <meta name="twitter:description"
+        content="Aprende conceptos de programación de forma sencilla con nuestro glosario para developers. Encuentra definiciones claras y ejemplos prácticos para mejorar tus habilidades de desarrollo.">
+      <meta name="twitter:image"
+        content="https://danielcastroperez.github.io/Glosario-para-developers/assets/imagenes/preview.webp">
+      <!-- Open Graph -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <header>
+      <img  class="logo" src="assets/imagenes/codigo_claro.webp" alt="Logo del glosario">
       <h1>Glosario para Developers</h1>
       <p>Aprende conceptos de programación de forma sencilla</p>
     </header>
@@ -17,7 +45,10 @@
       <section class="filtros" id="seccion-filtros">
         <div class="filtro-grupo">
           <label for="busqueda">Buscar:</label>
-          <input type="text" id="busqueda" placeholder="Nombre o palabra clave...">
+          <div class="busqueda-campo">
+            <span class="material-symbols-outlined" aria-hidden="true">search</span>
+            <input type="text" id="busqueda" placeholder="Nombre o palabra clave...">
+          </div>
         </div>
 
         <div class="filtro-grupo">
